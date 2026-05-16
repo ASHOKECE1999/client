@@ -2,8 +2,8 @@
   "name": "client",
   "version": "0.1.0",
   "private": true,
-  "scripts": {
-    "dev": "next dev",
+    "scripts": {
+    "dev": "set NODE_OPTIONS=--max-old-space-size=2048 && next dev --turbo",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
